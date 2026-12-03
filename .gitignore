@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Embedding checkpoints
+embeddings_checkpoint*.npy
